@@ -1,0 +1,17 @@
+{
+  "users": [
+    {
+      "id": "1760141051038",
+      "email": "emmyhenztech@gmail.com",
+      "password": "$2a$10$j2gPQ8NhYIOvaHLZPG/YKeElCqNfH7JODU0lOczQ8ZqxOqbFl5rdG",
+      "username": "Emmy",
+      "tokens": 4,
+      "followedTelegram": false,
+      "followedWhatsApp": false,
+      "lastDailyClaim": "2025-10-11",
+      "createdAt": "2025-10-11T00:04:11.038Z",
+      "subscription": "free",
+      "banned": false
+    }
+  ]
+}
