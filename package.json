@@ -1,7 +1,7 @@
 {
-  "name": "eht-faceswap",
+  "name": "orivo-face",
   "version": "1.0.0",
-  "description": "E.H.T Face Swap Application",
+  "description": "Orivo Face Application",
   "main": "server.js",
   "scripts": {
     "start": "node server.js",
@@ -13,7 +13,7 @@
     "express-session": "^1.17.3",
     "bcryptjs": "^2.4.3"
   },
-  "keywords": ["face-swap", "ai"],
+  "keywords": ["face-swap", "ai", "orivo-face"],
   "author": "Alex Musau",
   "license": "MIT"
 }
